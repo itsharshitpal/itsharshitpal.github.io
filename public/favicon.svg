@@ -1,34 +1,31 @@
 
-<svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <style>
     .bg { fill: #0b1220; }
-    .fg { fill: #ffffff; }
-    .accent { fill: #3b82f6; }
+    .ink { stroke: #ffffff; }
+    .accent { stroke: #3b82f6; }
 
     @media (prefers-color-scheme: light) {
       .bg { fill: #f8fafc; }
-      .fg { fill: #0f172a; }
-      .accent { fill: #2563eb; }
+      .ink { stroke: #0f172a; }
+      .accent { stroke: #2563eb; }
     }
   </style>
 
-  <rect class="bg" x="2" y="2" width="60" height="60" rx="15"/>
+  <rect class="bg" x="2" y="2" width="60" height="60" rx="14"/>
 
   <!-- H -->
-  <path class="fg"
-        d="M15 17 V47 M15 32 H32 M32 17 V47"
+  <path class="ink"
+        d="M16 17 V47 M16 32 H31 M31 17 V47"
         fill="none"
-        stroke="currentColor"
         stroke-width="5"
         stroke-linecap="round"
         stroke-linejoin="round"/>
 
   <!-- P -->
   <path class="accent"
-        d="M42 47 V17 H49 C63 17 63 34 49 34 H42"
+        d="M43 47 V17 H49 C62 17 62 34 49 34 H43"
         fill="none"
-        stroke="#3b82f6"
         stroke-width="5"
         stroke-linecap="round"
         stroke-linejoin="round"/>

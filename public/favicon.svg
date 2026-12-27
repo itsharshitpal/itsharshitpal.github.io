@@ -2,29 +2,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <style>
     .bg { fill: #0b1220; }
-    .ink { stroke: #ffffff; }
-    .accent { stroke: #3b82f6; }
+    .h { stroke: #ffffff; }
+    .p { stroke: #3b82f6; }
 
     @media (prefers-color-scheme: light) {
       .bg { fill: #f8fafc; }
-      .ink { stroke: #0f172a; }
-      .accent { stroke: #2563eb; }
+      .h { stroke: #0f172a; }
+      .p { stroke: #2563eb; }
     }
   </style>
 
   <rect class="bg" x="2" y="2" width="60" height="60" rx="14"/>
 
-  <!-- H -->
-  <path class="ink"
-        d="M16 17 V47 M16 32 H31 M31 17 V47"
+  <!-- lowercase h -->
+  <path class="h"
+        d="M13 17 V47 M13 34 C13 22 29 22 29 34 V47"
         fill="none"
         stroke-width="5"
         stroke-linecap="round"
         stroke-linejoin="round"/>
 
-  <!-- P -->
-  <path class="accent"
-        d="M43 47 V17 H49 C62 17 62 34 49 34 H43"
+  <!-- lowercase p -->
+  <path class="p"
+        d="M37 47 V27 M37 35 C37 23 53 23 53 35 C53 47 37 47 37 35"
         fill="none"
         stroke-width="5"
         stroke-linecap="round"
